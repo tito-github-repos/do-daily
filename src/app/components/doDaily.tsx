@@ -25,7 +25,7 @@ function MaskIcon({ src }: { src: string }) {
 const benefits = [
   { label: "Better Focus", icon: <MaskIcon src="/target-icon.svg" /> },
   { label: "Sharper Memory", icon: <MaskIcon src="/innovative-brain-icon.svg" /> },
-  { label: "Improved Speed", icon: <SpeedIcon /> },
+  // { label: "Improved Speed", icon: <SpeedIcon /> },
   { label: "Greater Confidence", icon: <SentimentSatisfiedAltIcon /> },
 ];
 
