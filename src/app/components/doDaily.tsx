@@ -53,7 +53,7 @@ export default function WhatIsDoDaily() {
             >
               What is{" "}
               <Box component="span" sx={{ color: "var(--primary)" }}>
-                Do Daily?
+                Drill Daily?
               </Box>
             </Typography>
 
@@ -65,7 +65,7 @@ export default function WhatIsDoDaily() {
                 mb: 3,
               }}
             >
-              Do Daily is a daily mental fitness initiative designed to stimulate the brain
+              Drill Daily is a daily mental fitness initiative designed to stimulate the brain
               through simple, focused exercises that take just 10 minutes a day.
             </Typography>
 

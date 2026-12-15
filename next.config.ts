@@ -14,7 +14,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/downloads/DoDaily-Exercise-Sheet.pdf",
+        source: "/downloads/DrillDaily-Exercise-Sheet.pdf",
         destination: "/#exercises",
         permanent: false,
       },

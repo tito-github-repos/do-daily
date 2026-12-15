@@ -61,7 +61,7 @@ export default function Footer() {
               fontSize: { xs: "0.8rem", md: "0.875rem" },
             }}
           >
-            &copy; 2026 Do Daily. All rights reserved.
+            &copy; 2026 Drill Daily. All rights reserved.
           </Typography>
 
           {/* Social icons */}

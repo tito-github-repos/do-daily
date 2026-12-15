@@ -6,20 +6,20 @@ import Navbar from "./components/navbar";
 import Footer from "./components/footer";
 
 // export const metadata: Metadata = {
-//   title: "Do Daily - Mentors Minds",
+//   title: "Drill Daily - Mentors Minds",
 //   description: "Train your brain. 10 minutes a day.",
 //   other: { "color-scheme": "light" },
 // };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://dodaily.co.in"),
+  metadataBase: new URL("https://drilldaily.com"),
   title: {
-    default: "Do Daily - Mentors Minds",
-    template: "%s | Do Daily",
+    default: "Drill Daily - Mentors Minds",
+    template: "%s | Drill Daily",
   },
   description: "Train your brain. 10 minutes a day.",
   openGraph: {
-    siteName: "Do Daily",
+    siteName: "Drill Daily",
     type: "website",
     locale: "en_IN",
     images: ["/images/hero-section.png"],

@@ -6,7 +6,7 @@ import { ACCESS_COOKIE, hasActiveAccess } from "@/lib/access";
 const FILE_PATH = path.join(
   process.cwd(),
   "private",
-  "DoDaily-Exercise-Sheet.pdf"
+  "DrillDaily-Exercise-Sheet.pdf"
 );
 
 export async function GET(req: NextRequest) {
@@ -34,7 +34,7 @@ export async function GET(req: NextRequest) {
     return new Response(new Uint8Array(file), {
       headers: {
         "Content-Type": "application/pdf",
-        "Content-Disposition": 'attachment; filename="DoDaily-Exercise-Sheet.pdf"',
+        "Content-Disposition": 'attachment; filename="DrillDaily-Exercise-Sheet.pdf"',
         "Cache-Control": "private, no-store",
       },
     });

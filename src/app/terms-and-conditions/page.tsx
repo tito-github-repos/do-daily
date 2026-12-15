@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import LegalPage, { type LegalSection } from "../components/legal-page";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Do Daily",
+  title: "Terms & Conditions | Drill Daily",
   description:
-    "Terms and Conditions for using the Do Daily website and its free daily mental fitness exercise sheet.",
+    "Terms and Conditions for using the Drill Daily website and its free daily mental fitness exercise sheet.",
 };
 
 const COMPANY =
@@ -14,18 +14,18 @@ const sections: LegalSection[] = [
   {
     heading: "Acceptance of these Terms",
     paragraphs: [
-      `These Terms & Conditions ("Terms") govern your access to and use of the Do Daily website (dodaily.co.in) and the services on it (together, the "Services"). The Services are operated by ${COMPANY} ("Do Daily", "we", "us" or "our"), Chennai, India.`,
+      `These Terms & Conditions ("Terms") govern your access to and use of the Drill Daily website (drilldaily.com) and the services on it (together, the "Services"). The Services are operated by ${COMPANY} ("Drill Daily", "we", "us" or "our"), Chennai, India.`,
       "By registering, downloading the exercise sheet, sending us a message or otherwise using the Services, you confirm that you have read, understood and agreed to these Terms and our Privacy Policy. If you do not agree, please do not use the Services.",
     ],
   },
   {
-    heading: "About Do Daily",
+    heading: "About Drill Daily",
     paragraphs: [
-      "Do Daily is a daily mental fitness initiative. It offers simple, focused exercises that take about 10 minutes a day to help you build focus, memory and confidence. Depending on what is available at the time, the Services include:",
+      "Drill Daily is a daily mental fitness initiative. It offers simple, focused exercises that take about 10 minutes a day to help you build focus, memory and confidence. Depending on what is available at the time, the Services include:",
     ],
     bullets: [
-      "Information about Do Daily and its warm-up exercises.",
-      "A free Do Daily exercise sheet (Exercise 1 and Exercise 2) that you can download after registering.",
+      "Information about Drill Daily and its warm-up exercises.",
+      "A free Drill Daily exercise sheet (Exercise 1 and Exercise 2) that you can download after registering.",
       "A contact section for questions and feedback.",
     ],
     afterBullets: [
@@ -35,7 +35,7 @@ const sections: LegalSection[] = [
   {
     heading: "Eligibility and children",
     paragraphs: [
-      "Do Daily is meant for everyone, from students to professionals. If you are under 18 years of age, you may use the Services only with the knowledge, consent and supervision of a parent or legal guardian. A parent or guardian who registers a child, or allows a child to use the Services, accepts these Terms on the child's behalf and is responsible for the child's use of the Services.",
+      "Drill Daily is meant for everyone, from students to professionals. If you are under 18 years of age, you may use the Services only with the knowledge, consent and supervision of a parent or legal guardian. A parent or guardian who registers a child, or allows a child to use the Services, accepts these Terms on the child's behalf and is responsible for the child's use of the Services.",
     ],
   },
   {
@@ -51,13 +51,13 @@ const sections: LegalSection[] = [
   {
     heading: "Free Services",
     paragraphs: [
-      "The Do Daily exercise sheet and the other Services described on this website are currently free of charge. We do not take any payment on this website. If we introduce a paid service in the future, its price and terms will be shown clearly before you buy it, and these Terms will be updated.",
+      "The Drill Daily exercise sheet and the other Services described on this website are currently free of charge. We do not take any payment on this website. If we introduce a paid service in the future, its price and terms will be shown clearly before you buy it, and these Terms will be updated.",
     ],
   },
   {
     heading: "Content and intellectual property",
     paragraphs: [
-      "All content on the Services, including the exercise sheet, exercises, text, designs, logos (including the Do Daily name and logo), illustrations and graphics, belongs to us or our licensors and is protected by copyright and other laws.",
+      "All content on the Services, including the exercise sheet, exercises, text, designs, logos (including the Drill Daily name and logo), illustrations and graphics, belongs to us or our licensors and is protected by copyright and other laws.",
       "Subject to these Terms, we grant you a limited, personal, non-exclusive, non-transferable, revocable licence to download, print and use the exercise sheet for your own (or your family's) non-commercial use.",
     ],
     bullets: [
@@ -80,7 +80,7 @@ const sections: LegalSection[] = [
   {
     heading: "No medical advice and no guarantee of results",
     paragraphs: [
-      "Do Daily exercises are meant for general mental fitness and learning. They are not medical advice, diagnosis or treatment, and are not a substitute for professional advice from a doctor, psychologist or other qualified person.",
+      "Drill Daily exercises are meant for general mental fitness and learning. They are not medical advice, diagnosis or treatment, and are not a substitute for professional advice from a doctor, psychologist or other qualified person.",
       "Individual results vary with age, effort, regularity of practice and other factors. We do not promise any particular improvement in focus, memory, confidence, marks or performance.",
     ],
   },
@@ -141,8 +141,8 @@ export default function TermsAndConditionsPage() {
       title="Terms & Conditions"
       lastUpdated="10 December 2026"
       intro={[
-        "Welcome to Do Daily. Please read these Terms & Conditions carefully before using our website or downloading our exercise sheet. They explain the rules for using Do Daily, what you can expect from us, and what we expect from you.",
-        "If a child uses Do Daily, we ask that a parent or guardian reads these Terms together with the child.",
+        "Welcome to Drill Daily. Please read these Terms & Conditions carefully before using our website or downloading our exercise sheet. They explain the rules for using Drill Daily, what you can expect from us, and what we expect from you.",
+        "If a child uses Drill Daily, we ask that a parent or guardian reads these Terms together with the child.",
       ]}
       sections={sections}
     />
