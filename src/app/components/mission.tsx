@@ -116,12 +116,12 @@ export default function VisionMission() {
                     mb: 0.5,
                   }}
                 >
-                  Brain Bites for Better Brain.
+                  Brain Bites for a Better Brain.
                 </Typography>
                 <Typography
                   sx={{ color: "#3f5a4a", fontSize: { xs: "0.95rem", md: "1.05rem" } }}
                 >
-                  Do Daily, Drill Daily, One Day. One Practice.
+                  Do Daily. Drill Daily. One Day, One Practice.
                 </Typography>
                 <Underline />
               </Box>

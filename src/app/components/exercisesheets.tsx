@@ -80,7 +80,9 @@ export default function ExerciseSheets() {
       setRegistered(false);
       setDialogOpen(true);
     } else if (result === "error") {
-      setDownloadError("The file couldn't be downloaded right now. Please try again.");
+      setDownloadError(
+        "The file couldn't be downloaded right now. Please try again.",
+      );
     }
   };
 
@@ -146,8 +148,8 @@ export default function ExerciseSheets() {
                 mb: 1.5,
               }}
             >
-              We do warming up exercises before any game we play. The same goes
-              for any mental work, say before a 2 or 3 hour exam.
+              We do warm-up exercises before any game we play. The same goes
+              for any mental work, say, before a 2- or 3-hour exam.
             </Typography>
             <Typography
               sx={{
@@ -219,6 +221,43 @@ export default function ExerciseSheets() {
               >
                 Exercise 1 &amp; Exercise 2
               </Typography>
+              {/* <Typography
+                sx={{
+                  fontWeight: 800,
+                  color: "#0f3d24",
+                  fontSize: { xs: "1.05rem", md: "1.15rem" },
+                  mb: 1.5,
+                }}
+              >
+                What&apos;s in the sheet
+              </Typography>
+              <Box sx={{ textAlign: "left", mb: 2.5 }}>
+                {[
+                  {
+                    name: "Exercise 1: Letters and Numbers",
+                    text: "Pair each letter with its number, forwards and backwards, first by reading and later from memory.",
+                  },
+                  {
+                    name: "Exercise 2: Number Sequences",
+                    text: "Run through the tables from 1 to 10 in your mind, counting up and down at a fast pace.",
+                  },
+                ].map((item) => (
+                  <Box key={item.name} sx={{ mb: 1.5 }}>
+                    <Typography
+                      sx={{
+                        fontWeight: 700,
+                        color: "#0f3d24",
+                        fontSize: "0.95rem",
+                      }}
+                    >
+                      {item.name}
+                    </Typography>
+                    <Typography sx={{ color: "#3f5a4a", fontSize: "0.9rem" }}>
+                      {item.text}
+                    </Typography>
+                  </Box>
+                ))}
+              </Box> */}
               <Typography sx={{ color: "#3f5a4a", mb: 2.5 }}>
                 Simple. Focused. Effective.
               </Typography>
@@ -232,7 +271,10 @@ export default function ExerciseSheets() {
                   fullWidth
                   startIcon={
                     downloading ? (
-                      <CircularProgress size={18} sx={{ color: "var(--white)" }} />
+                      <CircularProgress
+                        size={18}
+                        sx={{ color: "var(--white)" }}
+                      />
                     ) : (
                       <DownloadIcon />
                     )
@@ -252,6 +294,14 @@ export default function ExerciseSheets() {
                 >
                   Download Exercise Sheet
                 </Button>
+              )}
+
+              {!registered && (
+                <Typography
+                  sx={{ mt: 1.25, fontSize: "0.85rem", color: "#3f5a4a" }}
+                >
+                  Free after a quick registration.
+                </Typography>
               )}
 
               {downloadError && (
