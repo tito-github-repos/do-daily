@@ -11,7 +11,7 @@ type Item = { icon: React.ReactNode; href?: string; lines: string[] };
 const columns: Item[][] = [
   [
     { icon: <PhoneIcon />, href: "tel:+919499953257", lines: ["+91 9499953257"] },
-    { icon: <EmailIcon />, href: "mailto:dodailyusers@gmail.com", lines: ["dodailyusers@gmail.com"] },
+    { icon: <EmailIcon />, href: "mailto:drilldailyusers@gmail.com", lines: ["drilldailyusers@gmail.com"] },
   ],
   [
     {

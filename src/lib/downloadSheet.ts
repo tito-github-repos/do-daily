@@ -13,7 +13,7 @@ export async function downloadSheet(): Promise<DownloadResult> {
 
     const link = document.createElement("a");
     link.href = url;
-    link.download = "DoDaily-Exercise-Sheet.pdf";
+    link.download = "DrillDaily-Exercise-Sheet.pdf";
     document.body.appendChild(link);
     link.click();
     link.remove();

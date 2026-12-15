@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import LegalPage, { type LegalSection } from "../components/legal-page";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Do Daily",
+  title: "Privacy Policy | Drill Daily",
   description:
-    "How Do Daily collects, uses, stores and protects personal information of visitors and registered users.",
+    "How Drill Daily collects, uses, stores and protects personal information of visitors and registered users.",
 };
 
 const COMPANY =
@@ -14,13 +14,13 @@ const sections: LegalSection[] = [
   {
     heading: "Who we are",
     paragraphs: [
-      `This Privacy Policy explains how ${COMPANY} ("Do Daily", "we", "us" or "our"), based at B4, Lumiers Enclave, #5/1092, Giri Nagar Main Road, Ramapuram, Chennai 600089, India, handles personal information when you use the Do Daily website (dodaily.co.in) and download the Do Daily exercise sheet (the "Services"). For the purposes of Indian data protection law, we are the data fiduciary for the information described here.`,
+      `This Privacy Policy explains how ${COMPANY} ("Drill Daily", "we", "us" or "our"), based at B4, Lumiers Enclave, #5/1092, Giri Nagar Main Road, Ramapuram, Chennai 600089, India, handles personal information when you use the Drill Daily website (drilldaily.com) and download the Drill Daily exercise sheet (the "Services"). For the purposes of Indian data protection law, we are the data fiduciary for the information described here.`,
     ],
   },
   {
     heading: "Information we collect",
     paragraphs: [
-      "We collect only what we need to run the Services. Depending on how you use Do Daily, this includes:",
+      "We collect only what we need to run the Services. Depending on how you use Drill Daily, this includes:",
     ],
     bullets: [
       "Registration details: your full name, email address and mobile number, entered on the Register form to download the exercise sheet.",
@@ -38,7 +38,7 @@ const sections: LegalSection[] = [
       "To register you and let you download the exercise sheet.",
       "To recognise that an email address is already registered, so we do not create duplicates.",
       "To contact you about your registration or reply to your questions or feedback.",
-      "To tell you about Do Daily, if you have agreed to hear from us. You can ask us to stop at any time.",
+      "To tell you about Drill Daily, if you have agreed to hear from us. You can ask us to stop at any time.",
       "To protect the Services against fraud, bots and misuse, and to fix errors and improve the Services.",
       "To comply with legal obligations.",
     ],
@@ -49,7 +49,7 @@ const sections: LegalSection[] = [
   {
     heading: "Children's privacy",
     paragraphs: [
-      "Do Daily is meant for everyone, including students. We handle the personal information of anyone under 18 with extra care.",
+      "Drill Daily is meant for everyone, including students. We handle the personal information of anyone under 18 with extra care.",
     ],
     bullets: [
       "A parent or guardian is expected to register a child, or give consent for a child to register.",
@@ -61,7 +61,7 @@ const sections: LegalSection[] = [
   {
     heading: "Who we share information with",
     paragraphs: [
-      "We share information only with service providers who help us run Do Daily, and only as needed for their service. They act on our instructions and must protect the information:",
+      "We share information only with service providers who help us run Drill Daily, and only as needed for their service. They act on our instructions and must protect the information:",
     ],
     bullets: [
       "Cloudflare: bot protection and security checks on our forms.",
@@ -87,7 +87,7 @@ const sections: LegalSection[] = [
   {
     heading: "How long we keep information",
     bullets: [
-      "Registration details: for as long as the Do Daily programme runs, and for a reasonable period after, so that you can return and download the sheet again.",
+      "Registration details: for as long as the Drill Daily programme runs, and for a reasonable period after, so that you can return and download the sheet again.",
       "Messages and emails: for as long as needed to respond and to keep records of our communication with you.",
     ],
     afterBullets: [
@@ -141,8 +141,8 @@ export default function PrivacyPolicyPage() {
       title="Privacy Policy"
       lastUpdated="10 December 2026"
       intro={[
-        "Your privacy, and especially the privacy of children, matters to us. This policy explains what information Do Daily collects, why we collect it, who we share it with and what choices you have.",
-        "By registering, downloading the exercise sheet or otherwise using the Services, you agree to the practices described here. If a child uses Do Daily, we ask that a parent or guardian reads this policy too.",
+        "Your privacy, and especially the privacy of children, matters to us. This policy explains what information Drill Daily collects, why we collect it, who we share it with and what choices you have.",
+        "By registering, downloading the exercise sheet or otherwise using the Services, you agree to the practices described here. If a child uses Drill Daily, we ask that a parent or guardian reads this policy too.",
       ]}
       sections={sections}
     />
