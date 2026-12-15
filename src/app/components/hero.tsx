@@ -53,7 +53,7 @@ export default function Hero() {
                 fontSize: { xs: "1.7rem", sm: "2.3rem", lg: "2.8rem" },
               }}
             >
-              Where Focus Goes,
+              Where Focus Goes,{" "}
               <Box
                 component="span"
                 sx={{

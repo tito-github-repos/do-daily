@@ -7,23 +7,35 @@ import HowItWorks from "./components/howItWorks";
 import Mission from "./components/mission";
 import Pillars from "./components/pillars";
 import StartExercise from "./components/startExcercise";
-   import Register from "./components/register";
+import Register from "./components/register";
 
+export const metadata = {
+  title: "Do Daily - Mentors Minds",
+  description:
+    "Train your brain. 10 minutes a day.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Do Daily - Mentors Minds",
+    description:
+      "Train your brain. 10 minutes a day.",
+    url: "/",
+  },
+};
 
 export default function Home() {
-   return (
+  return (
     <>
       <Hero />
       <Mission />
       <Pillars />
       <WhatIsDoDaily />
       <ExerciseSheets />
-      <Register />     
-     
+      <Register />
+
       {/* <HowItWorks/> */}
       {/* <StartExercise/> */}
       {/* <Goal/> */}
-      <Contact/>
+      <Contact />
     </>
   );
 }
