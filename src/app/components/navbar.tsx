@@ -55,7 +55,7 @@ function Logo({ onClick }: LogoProps) {
       <Box
         component="img"
         src="/innovative-brain-icon.svg"
-        alt="Do Daily brain logo"
+        alt="Drill Daily brain logo"
         sx={{
           width: { xs: 28, sm: 32, md: 40 },
           height: { xs: 28, sm: 32, md: 40 },
@@ -75,7 +75,7 @@ function Logo({ onClick }: LogoProps) {
         }}
       >
         <Box component="span" sx={{ color: "var(--black)" }}>
-          Do
+          Drill
         </Box>{" "}
         <Box component="span" sx={{ color: "var(--primary)" }}>
           Daily

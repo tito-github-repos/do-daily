@@ -277,7 +277,7 @@ export default function Register() {
                 fontSize: { xs: "1rem", md: "1.1rem" },
               }}
             >
-              Your free Do Daily exercise sheet is one step away.
+              Your free Drill Daily exercise sheet is one step away.
             </Typography>
 
             {/* Feature list */}

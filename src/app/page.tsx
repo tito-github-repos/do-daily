@@ -10,12 +10,12 @@ import StartExercise from "./components/startExcercise";
 import Register from "./components/register";
 
 export const metadata = {
-  title: "Do Daily - Mentors Minds",
+  title: "Drill Daily - Mentors Minds",
   description:
     "Train your brain. 10 minutes a day.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Do Daily - Mentors Minds",
+    title: "Drill Daily - Mentors Minds",
     description:
       "Train your brain. 10 minutes a day.",
     url: "/",

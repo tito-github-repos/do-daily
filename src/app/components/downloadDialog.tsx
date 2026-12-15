@@ -183,8 +183,8 @@ export function SuccessDialog({
         }
         message={
           alreadyRegistered
-            ? "This email is already registered with Do Daily. Your exercise sheet is ready."
-            : "Thank you for joining Do Daily. Your exercise sheet is ready."
+            ? "This email is already registered with Drill Daily. Your exercise sheet is ready."
+            : "Thank you for joining Drill Daily. Your exercise sheet is ready."
         }
       />
     </DialogShell>

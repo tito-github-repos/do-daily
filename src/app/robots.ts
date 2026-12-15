@@ -3,6 +3,6 @@ import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/", disallow: ["/api/"] },
-    sitemap: "https://dodaily.co.in/sitemap.xml",
+    sitemap: "https://drilldaily.com/sitemap.xml",
   };
 }

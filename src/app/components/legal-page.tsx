@@ -21,7 +21,7 @@ const GREEN = "#16a34a";
 
 // Contact details shown at the bottom of every legal page
 const CONTACT = {
-  email: "dodailyusers@gmail.com",
+  email: "drilldailyusers@gmail.com",
   phone: "+91 9499953257",
   phoneHref: "tel:+919499953257",
   address:
