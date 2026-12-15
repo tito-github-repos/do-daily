@@ -1,11 +1,15 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link"; // NEW
 import {
   Alert,
   Box,
   Button,
+  Checkbox, // NEW
   CircularProgress,
   Container,
+  FormControlLabel, // NEW
+  FormHelperText, // NEW
   Grid,
   TextField,
   Typography,
@@ -30,6 +34,9 @@ const PHONE_MAX = 10;
 
 const EMPTY_VALUES: Values = { name: "", email: "", phone: "", website: "" };
 
+const CONSENT_ERROR =
+  "Please accept the Terms & Conditions and Privacy Policy to continue."; // NEW
+
 const FEATURES = [
   { icon: BoltIcon, title: "Fast", text: "Ready in a minute." },
   { icon: FavoriteBorderIcon, title: "Healthy Habits", text: "Small steps, daily." },
@@ -43,6 +50,14 @@ const fieldSx = {
     "&.Mui-focused fieldset": { borderColor: "var(--primary)" },
   },
   "& label.Mui-focused": { color: "var(--primary)" },
+} as const;
+
+// NEW: style for the Terms / Privacy links inside the consent label
+const consentLinkSx = {
+  color: "var(--primary)",
+  fontWeight: 600,
+  textDecoration: "underline",
+  "&:hover": { filter: "brightness(0.85)" },
 } as const;
 
 // Digits only, max 10. For pasted text, also drop a +91 / 0 prefix.
@@ -87,6 +102,10 @@ export default function Register() {
   const [registeredName, setRegisteredName] = useState("");
   const turnstileRef = useRef<TurnstileInstance | null>(null);
 
+  // NEW: consent checkbox (checked in the browser only, not sent to the server)
+  const [consent, setConsent] = useState(false);
+  const [consentTouched, setConsentTouched] = useState(false);
+
   // Turnstile needs about 300px, so use the compact widget on very small phones
   const tinyScreen = useMediaQuery("(max-width:359px)");
 
@@ -95,6 +114,10 @@ export default function Register() {
 
   const showError = (field: FieldName) =>
     touched[field] || submitted ? errors[field] : undefined;
+
+  // NEW: show the consent error after a submit attempt or after the box was toggled
+  const consentError =
+    (consentTouched || submitted) && !consent ? CONSENT_ERROR : "";
 
   // The download popup can send the email the visitor already typed
   useEffect(() => {
@@ -126,6 +149,12 @@ export default function Register() {
     setField("phone", cleanPhone(e.clipboardData.getData("text"), true));
   };
 
+  // NEW
+  const handleConsentChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setConsent(e.target.checked);
+    setConsentTouched(true);
+  };
+
   const resetTurnstile = () => {
     setToken("");
     turnstileRef.current?.reset();
@@ -138,7 +167,8 @@ export default function Register() {
     setServerError("");
     setSubmitted(true);
 
-    if (Object.keys(errors).length > 0) return;
+    // NEW: consent is required together with the valid fields
+    if (Object.keys(errors).length > 0 || !consent) return;
 
     if (!token) {
       setServerError("Please complete the security check.");
@@ -185,6 +215,9 @@ export default function Register() {
       setValues(EMPTY_VALUES);
       setTouched({});
       setSubmitted(false);
+      // NEW: clear the checkbox too
+      setConsent(false);
+      setConsentTouched(false);
       // unlock the download card on the page (the API already set the cookie)
       window.dispatchEvent(new Event(REGISTERED_EVENT));
     }
@@ -407,6 +440,76 @@ export default function Register() {
                   required
                   sx={fieldSx}
                 />
+
+                {/* NEW: Consent checkbox + parent/guardian note */}
+                <Box>
+                  <FormControlLabel
+                    sx={{ alignItems: "flex-start", m: 0, mr: 0 }}
+                    control={
+                      <Checkbox
+                        checked={consent}
+                        onChange={handleConsentChange}
+                        sx={{
+                          p: 0,
+                          mr: 1.25,
+                          color: consentError ? "#d32f2f" : "#9CA3AF",
+                          "&.Mui-checked": { color: "var(--primary)" },
+                        }}
+                      />
+                    }
+                    label={
+                      <Typography
+                        sx={{
+                          color: "#374151",
+                          fontSize: "0.95rem",
+                          lineHeight: "24px", // same height as the checkbox icon, so both line up
+                        }}
+                      >
+                        I agree to the{" "}
+                        <Typography
+                          component={Link}
+                          href="/terms-and-conditions"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          sx={{ ...consentLinkSx, fontSize: "inherit" }}
+                        >
+                          Terms &amp; Conditions
+                        </Typography>{" "}
+                        and{" "}
+                        <Typography
+                          component={Link}
+                          href="/privacy-policy"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          sx={{ ...consentLinkSx, fontSize: "inherit" }}
+                        >
+                          Privacy Policy
+                        </Typography>
+                        .
+                      </Typography>
+                    }
+                  />
+
+                  {consentError && (
+                    <FormHelperText error sx={{ ml: 0, mt: 0 }}>
+                      {consentError}
+                    </FormHelperText>
+                  )}
+
+                  {/* <Typography
+                    sx={{
+                      mt: 0.5,
+                      color: "#6B7280",
+                      fontSize: "0.85rem",
+                      lineHeight: 1.5,
+                    }}
+                  >
+                    If you are under 18, a parent or guardian must register or
+                    give consent.
+                  </Typography> */}
+                </Box>
 
                 {/* Cloudflare Turnstile */}
                 <Box sx={{ minHeight: 65, width: "100%", overflow: "hidden" }}>
